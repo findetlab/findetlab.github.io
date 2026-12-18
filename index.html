@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FinDet - Smart Expense Tracker</title>
-    <meta name="description" content="FinDet is a privacy-focused, offline-first expense tracking app that securely manages your finances on your device, with optional SMS transaction detection, receipt tracking, and private Google Drive email sync.">
+    <title>FinDetLab — Privacy-First Personal Finance Apps</title>
+    <meta name="description" content="FinDetLab is an independent app studio building offline-first, privacy-respecting Android tools, including FinDet Smart Expense Tracker.">
     <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <meta name="google-site-verification" content="XaonsXEU2-pwKtj4fRCHcCCrG9O-Ccu9H9t2zBLEx5s" />
@@ -13,15 +13,15 @@
     <header>
         <nav class="container">
             <div class="nav-brand">
-                <a href="https://findetlab.github.io/findetapp/" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: inherit;">
-                    <img src="images/app-icon.png" alt="FinDet" class="logo">
-                    <span class="brand-name">FinDet</span>
+                <a href="https://findetlab.github.io/" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: inherit;">
+                    <img src="images/app-icon.png" alt="FinDetLab" class="logo">
+                    <span class="brand-name">FinDetLab</span>
                 </a>
             </div>
             <ul class="nav-links">
-                <li><a href="https://findetlab.github.io/findetapp/">Home</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#download">Download</a></li>
+                <li><a href="#apps">Our Apps</a></li>
+                <li><a href="#principles">Principles</a></li>
+                <li><a href="https://findetlab.github.io/findetapp/">FinDet App</a></li>
                 <li><a href="https://findetlab.github.io/findetapp/support.html">Support</a></li>
                 <li><a href="https://findetlab.github.io/findetapp/privacy-policy.html">Privacy</a></li>
             </ul>
@@ -29,146 +29,116 @@
     </header>
 
     <main>
-        <!-- Hero Section -->
+        <!-- Parent Studio Hero Section -->
         <section class="hero">
             <div class="container">
                 <div class="hero-content">
-                    <h1>Smart Expense Tracking Made Simple</h1>
-                    <p class="hero-subtitle">FinDet automatically detects transactions from your SMS messages and helps you track expenses effortlessly. Take control of your finances with intelligent categorization and detailed analytics.</p>
+                    <p style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; margin-bottom: 12px;">Independent App Studio</p>
+                    <h1>Privacy-First Financial Tools Built for Your Device</h1>
+                    <p class="hero-subtitle">FinDetLab builds lightweight, offline-first Android applications designed to give you full control over your personal data—with zero developer servers, zero ads, and complete transparency.</p>
                     <div class="hero-buttons">
-                        <a href="#download" class="btn btn-primary">Download App</a>
-                        <a href="https://findetlab.github.io/findetapp/" class="btn btn-secondary">Visit App Homepage</a>
+                        <a href="https://findetlab.github.io/findetapp/" class="btn btn-primary">Explore FinDet App →</a>
+                        <a href="#principles" class="btn btn-secondary">Our Principles</a>
                     </div>
                 </div>
                 <div class="hero-image">
-                    <img src="images/app-dashboard.png" alt="FinDet App Screenshot" class="app-screenshot">
+                    <div style="background: rgba(255, 255, 255, 0.96); color: #1f2937; border-radius: 20px; padding: 28px; box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14); max-width: 360px; margin: 0 auto; text-align: left;">
+                        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                            <img src="images/app-icon.png" alt="FinDet Icon" style="width: 48px; height: 48px; border-radius: 12px;">
+                            <div>
+                                <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; color: #667eea; letter-spacing: 0.05em;">Flagship Product</div>
+                                <div style="font-size: 20px; font-weight: 700; color: #111827;">FinDet</div>
+                            </div>
+                        </div>
+                        <p style="font-size: 14px; line-height: 1.6; color: #4b5563; margin-bottom: 18px;">Offline-first smart expense tracker for Android with local SMS/RCS detection, receipt linking, budgeting, and optional private Google Drive email sync.</p>
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="https://findetlab.github.io/findetapp/" class="btn btn-primary" style="font-size: 14px; padding: 10px 16px;">Visit App Homepage</a>
+                            <a href="https://findetlab.github.io/findetapp/privacy-policy.html" style="font-size: 14px; padding: 10px 6px; font-weight: 600; color: #4f46e5; text-decoration: none;">Privacy Policy →</a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Features Section -->
-        <section id="features" class="features">
+        <!-- Featured Product Section -->
+        <section id="apps" class="features">
             <div class="container">
-                <h2>Powerful Features to Master Your Finances</h2>
-                <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">FinDet combines automation with privacy to deliver the ultimate expense tracking experience</p>
-                
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">📱</div>
-                        <h3>Auto SMS/RCS Expense Tracking</h3>
-                        <p><strong>Essential Feature:</strong> Automatically reads and categorizes transactions from bank SMS and RCS messages. Analyze your past spending instantly - no manual entry for 95% of transactions. All processing happens locally on your device.</p>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">📸</div>
-                        <h3>Receipt Image Linking</h3>
-                        <p><strong>Essential Feature:</strong> Attach receipt photos to transactions for complete records. Perfect for business expenses, warranty claims, and tax documentation. Images stored securely on your device.</p>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">💾</div>
-                        <h3>Local Data Backup</h3>
-                        <p>Export and backup your financial data to your preferred location. Complete control over your data - backup to cloud storage or local files as you choose.</p>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">🎯</div>
-                        <h3>Smart Budgeting</h3>
-                        <p>Set category-wise budgets and get alerts when you're close to limits. Plan your spending and stay on track with intelligent budget management.</p>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">📊</div>
-                        <h3>Historic Spends Analysis</h3>
-                        <p>View detailed spending patterns over months and years. Visualize where your money goes with charts, trends, and category breakdowns.</p>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">💳</div>
-                        <h3>Multi-Account Support</h3>
-                        <p>Track multiple bank accounts, credit cards, and digital wallets all in one place. Unified view of your entire financial ecosystem.</p>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">📲</div>
-                        <h3>Home Screen Widgets</h3>
-                        <p>Quick access to your financial summary right from your home screen. Customizable widgets for banks, cards, and spending overview.</p>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">🔒</div>
-                        <h3>Privacy-First Design</h3>
-                        <p><strong>100% Offline Core:</strong> All your financial data stays encrypted on your device. We never see your transactions, SMS messages, or account details. Complete transparency guaranteed.</p>
-                    </div>
-                </div>
+                <h2>Our Products</h2>
+                <p style="text-align: center; max-width: 720px; margin: 0 auto 40px;">Focused software crafted with local-first architecture and honest data practices.</p>
 
-                <!-- Essential Permissions Section -->
-                <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 16px; padding: 40px; margin-top: 60px; color: white; text-align: center;">
-                    <h2 style="color: white; margin-bottom: 20px;">Essential Permissions for Full Feature Access</h2>
-                    <p style="font-size: 18px; margin-bottom: 30px; line-height: 1.6;">To serve you better and utilize FinDet to its fullest potential, we recommend granting these <strong>optional</strong> permissions:</p>
-                    
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; text-align: left;">
-                        <div style="background: rgba(255,255,255,0.15); padding: 24px; border-radius: 12px; backdrop-filter: blur(10px);">
-                            <h3 style="color: white; margin-bottom: 12px;">📱 SMS/RCS Reading</h3>
-                            <p style="color: rgba(255,255,255,0.95); font-size: 14px; line-height: 1.5;">Automatically track expenses from bank messages. Essential for analyzing past and future spending patterns. 100% local processing.</p>
+                <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 20px; padding: 36px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 36px; align-items: center;">
+                    <div>
+                        <div style="display: inline-flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                            <img src="images/app-icon.png" alt="FinDet" style="width: 52px; height: 52px; border-radius: 12px;">
+                            <div>
+                                <h3 style="margin: 0; font-size: 24px;">FinDet — Smart Expense Tracker</h3>
+                                <span style="font-size: 13px; color: #6b7280;">Available on Android (Google Play)</span>
+                            </div>
                         </div>
-                        
-                        <div style="background: rgba(255,255,255,0.15); padding: 24px; border-radius: 12px; backdrop-filter: blur(10px);">
-                            <h3 style="color: white; margin-bottom: 12px;">📷 Camera Access</h3>
-                            <p style="color: rgba(255,255,255,0.95); font-size: 14px; line-height: 1.5;">Attach receipt images to transactions for complete records. Perfect for business expenses and tax documentation.</p>
+                        <p style="line-height: 1.7; color: #4b5563; margin-bottom: 20px;">FinDet automates personal finance tracking without forcing your data onto cloud servers. Track bank accounts, debit/credit cards, UPI, and wallets locally on your device—with an optional, user-controlled Google Drive (<code>drive.file</code>) bridge for email alerts.</p>
+                        <ul style="margin: 0 0 24px 18px; line-height: 1.8; color: #374151;">
+                            <li>100% local on-device storage with encryption</li>
+                            <li>Auto SMS/RCS transaction, statement &amp; cashback tracking</li>
+                            <li>Optional Google Drive email sync (strictly <code>drive.file</code> scope)</li>
+                            <li>No account required, no ads, and no third-party data sharing</li>
+                        </ul>
+                        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px;">
+                            <a href="https://findetlab.github.io/findetapp/" class="btn btn-primary">Open FinDet Homepage</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.findet" class="download-btn" style="display: inline-block;">
+                                <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="store-badge" style="height: 48px; width: auto;">
+                            </a>
                         </div>
                     </div>
-                    
-                    <p style="margin-top: 30px; font-size: 16px; font-weight: 500;">✓ All permissions are optional — You can use the app without them<br>✓ All financial data stays on your device — We never share or sell your data<br>✓ Complete transparency — Every data flow is disclosed</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Download Section -->
-        <section id="download" class="download">
-            <div class="container">
-                <div class="download-content">
-                    <h2>Download FinDet Today</h2>
-                    <p>Start tracking your expenses intelligently. Available on Google Play Store.</p>
-                    <div class="download-buttons">
-                        <a href="https://play.google.com/store/apps/details?id=com.findet" class="download-btn">
-                            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="store-badge">
+                    <div style="text-align: center;">
+                        <a href="https://findetlab.github.io/findetapp/">
+                            <img src="images/app-dashboard.png" alt="FinDet App Preview" class="app-screenshot" style="max-height: 420px; width: auto; border-radius: 16px;">
                         </a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Privacy & Transparency Section -->
-        <section class="about">
+        <!-- Studio Engineering & Privacy Principles -->
+        <section id="principles" class="features" style="padding-top: 20px;">
             <div class="container">
-                <div class="about-content">
-                    <h2>Privacy-First with Complete Transparency</h2>
-                    <p><strong>Your Financial Data Stays on Your Device:</strong> Unlike other expense trackers, FinDet stores ALL your financial data locally on your device with bank-level encryption. We never see your transaction data, account details, or SMS messages.</p>
-                    
-                    <h3>100% Offline Core Features</h3>
-                    <p>FinDet's core features work completely offline with no internet connection required. Your financial data never leaves your device. We do NOT share, sell, or transmit your data to any third party.</p>
-                    
-                    <h3>Optional Features (With Full Disclosure)</h3>
-                    <p>We offer optional features that enhance convenience while keeping your financial data under your control:</p>
-                    <ul style="text-align: left; max-width: 700px; margin: 0 auto;">
-                        <li><strong>SMS/RCS Auto-Detection (Optional):</strong> Reads financial SMS and RCS messages. All processing happens 100% locally on your device. No messages leave your device. <a href="https://findetlab.github.io/findetapp/privacy-policy.html#sms-feature">Learn more →</a></li>
-                        <li><strong>Email Sync via Google Drive (Optional):</strong> Uses exclusively the restricted-to-file <code>drive.file</code> scope to read a single app-created bridge file in your own Google Drive—never accessing your Gmail inbox or other Drive files. <a href="https://findetlab.github.io/findetapp/privacy-policy.html#google-api-disclosure">Learn more →</a></li>
-                    </ul>
+                <h2>The FinDetLab Standard</h2>
+                <p style="text-align: center; max-width: 720px; margin: 0 auto 40px;">Every product published under FinDetLab follows four non-negotiable engineering principles.</p>
 
-                    <h3>Complete Transparency Guarantee</h3>
-                    <p><strong>Nothing Hidden:</strong> We disclose every data flow, every third-party service, and every optional feature. Your privacy is protected by design, and your trust is earned through transparency.</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>Local-First by Default</h3>
+                        <p>Your personal data belongs on your device. Core features work completely offline without requiring logins, accounts, or central cloud databases.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Zero Developer Servers</h3>
+                        <p>We do not operate backend servers that harvest or store your financial history. What happens on your phone stays under your control.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🔑</div>
+                        <h3>Minimal, Opt-In Permissions</h3>
+                        <p>Every automation permission—including SMS/RCS reading, camera receipts, and optional Google Drive <code>drive.file</code> sync—is strictly optional and revocable anytime.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📄</div>
+                        <h3>Full Policy Transparency</h3>
+                        <p>No ads, no analytics trackers, and no hidden data sharing. Review our complete disclosures anytime in our <a href="https://findetlab.github.io/findetapp/privacy-policy.html">Privacy Policy</a>.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section class="about">
+        <!-- About FinDetLab Section -->
+        <section id="about" class="about">
             <div class="container">
                 <div class="about-content">
-                    <h2>About FinDet</h2>
-                    <p>FinDet was created to solve the common problem of expense tracking while maintaining your complete privacy. Instead of manually entering every transaction, FinDet intelligently reads your SMS and RCS messages from banks and payment providers to automatically categorize and track your expenses - all processed locally on your device.</p>
-                    <p><strong>Built Different:</strong> FinDet prioritizes your privacy above all else. We believe financial apps should be transparent about data handling and give you complete control.</p>
+                    <h2>About FinDetLab</h2>
+                    <p>FinDetLab is an independent software initiative dedicated to building practical, privacy-respecting mobile utilities. We believe users shouldn't have to trade personal financial privacy for everyday convenience.</p>
+                    <p>Looking for app features, setup guides, or privacy details for FinDet? Head directly to the <a href="https://findetlab.github.io/findetapp/"><strong>FinDet App Homepage</strong></a> or visit our <a href="https://findetlab.github.io/findetapp/support.html"><strong>Support Center</strong></a>.</p>
                 </div>
             </div>
         </section>
@@ -179,18 +149,17 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <div class="footer-brand">
-                        <img src="images/app-icon.png" alt="FinDet" class="footer-logo">
-                        <span class="brand-name">FinDet</span>
+                        <img src="images/app-icon.png" alt="FinDetLab" class="footer-logo">
+                        <span class="brand-name">FinDetLab</span>
                     </div>
-                    <p>Smart expense tracking made simple.</p>
+                    <p>Independent studio building privacy-first personal finance tools.</p>
                 </div>
                 <div class="footer-section">
-                    <h4>App</h4>
+                    <h4>Products</h4>
                     <ul>
-                        <li><a href="https://findetlab.github.io/findetapp/">App Homepage</a></li>
-                        <li><a href="#features">Features</a></li>
-                        <li><a href="#download">Download</a></li>
-                        <li><a href="https://findetlab.github.io/findetapp/support.html">Support</a></li>
+                        <li><a href="https://findetlab.github.io/findetapp/">FinDet App Homepage</a></li>
+                        <li><a href="https://play.google.com/store/apps/details?id=com.findet">FinDet on Google Play</a></li>
+                        <li><a href="https://findetlab.github.io/findetapp/support.html">Support &amp; Help Center</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
@@ -209,27 +178,28 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 FinDet. All rights reserved.</p>
+                <p>&copy; 2026 FinDetLab. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
     <script>
-        // Smooth scrolling for navigation links
+        // Smooth scrolling for in-page navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
             });
         });
 
         // Mobile navigation toggle
         const navToggle = document.querySelector('.nav-toggle');
         const navLinks = document.querySelector('.nav-links');
-        
-        if (navToggle) {
+
+        if (navToggle && navLinks) {
             navToggle.addEventListener('click', () => {
                 navLinks.classList.toggle('active');
             });
