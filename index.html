@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FinDet - Smart Expense Tracker</title>
-    <meta name="description" content="FinDet is a privacy-focused, 100% offline expense tracking app that securely manages your finances on your device, with optional SMS transaction detection and receipt tracking features.">
+    <meta name="description" content="FinDet is a privacy-focused, offline-first expense tracking app that securely manages your finances on your device, with optional SMS transaction detection, receipt tracking, and private Google Drive email sync.">
     <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <meta name="google-site-verification" content="XaonsXEU2-pwKtj4fRCHcCCrG9O-Ccu9H9t2zBLEx5s" />
@@ -13,14 +13,17 @@
     <header>
         <nav class="container">
             <div class="nav-brand">
-                <img src="images/app-icon.png" alt="FinDet" class="logo">
-                <span class="brand-name">FinDet</span>
+                <a href="https://findetlab.github.io/findetapp/" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: inherit;">
+                    <img src="images/app-icon.png" alt="FinDet" class="logo">
+                    <span class="brand-name">FinDet</span>
+                </a>
             </div>
             <ul class="nav-links">
+                <li><a href="https://findetlab.github.io/findetapp/">Home</a></li>
                 <li><a href="#features">Features</a></li>
                 <li><a href="#download">Download</a></li>
-                <li><a href="support.html">Support</a></li>
-                <li><a href="privacy-policy.html">Privacy</a></li>
+                <li><a href="https://findetlab.github.io/findetapp/support.html">Support</a></li>
+                <li><a href="https://findetlab.github.io/findetapp/privacy-policy.html">Privacy</a></li>
             </ul>
         </nav>
     </header>
@@ -34,7 +37,7 @@
                     <p class="hero-subtitle">FinDet automatically detects transactions from your SMS messages and helps you track expenses effortlessly. Take control of your finances with intelligent categorization and detailed analytics.</p>
                     <div class="hero-buttons">
                         <a href="#download" class="btn btn-primary">Download App</a>
-                        <a href="#features" class="btn btn-secondary">Learn More</a>
+                        <a href="https://findetlab.github.io/findetapp/" class="btn btn-secondary">Visit App Homepage</a>
                     </div>
                 </div>
                 <div class="hero-image">
@@ -147,9 +150,10 @@
                     <p>FinDet's core features work completely offline with no internet connection required. Your financial data never leaves your device. We do NOT share, sell, or transmit your data to any third party.</p>
                     
                     <h3>Optional Features (With Full Disclosure)</h3>
-                    <p>We offer optional features that enhance convenience while keeping your financial data on your device:</p>
+                    <p>We offer optional features that enhance convenience while keeping your financial data under your control:</p>
                     <ul style="text-align: left; max-width: 700px; margin: 0 auto;">
-                        <li><strong>SMS/RCS Auto-Detection (Optional):</strong> Reads SMS and RCS messages. All processing happens 100% locally on your device. No messages leave your device. <a href="privacy-policy.html#sms-feature">Learn more →</a></li>
+                        <li><strong>SMS/RCS Auto-Detection (Optional):</strong> Reads financial SMS and RCS messages. All processing happens 100% locally on your device. No messages leave your device. <a href="https://findetlab.github.io/findetapp/privacy-policy.html#sms-feature">Learn more →</a></li>
+                        <li><strong>Email Sync via Google Drive (Optional):</strong> Uses exclusively the restricted-to-file <code>drive.file</code> scope to read a single app-created bridge file in your own Google Drive—never accessing your Gmail inbox or other Drive files. <a href="https://findetlab.github.io/findetapp/privacy-policy.html#google-api-disclosure">Learn more →</a></li>
                     </ul>
 
                     <h3>Complete Transparency Guarantee</h3>
@@ -183,28 +187,29 @@
                 <div class="footer-section">
                     <h4>App</h4>
                     <ul>
+                        <li><a href="https://findetlab.github.io/findetapp/">App Homepage</a></li>
                         <li><a href="#features">Features</a></li>
                         <li><a href="#download">Download</a></li>
-                        <li><a href="support.html">Support</a></li>
+                        <li><a href="https://findetlab.github.io/findetapp/support.html">Support</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Legal</h4>
                     <ul>
-                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="https://findetlab.github.io/findetapp/privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="https://findetlab.github.io/findetapp/terms.html">Terms of Service</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Contact</h4>
                     <ul>
                         <li><a href="mailto:findetlab.app@gmail.com">findetlab.app@gmail.com</a></li>
-                        <li><a href="support.html">Help Center</a></li>
+                        <li><a href="https://findetlab.github.io/findetapp/support.html">Help Center</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 FinDet. All rights reserved.</p>
+                <p>&copy; 2026 FinDet. All rights reserved.</p>
             </div>
         </div>
     </footer>
